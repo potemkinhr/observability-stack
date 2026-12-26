@@ -4,3 +4,8 @@ data/
 loki-data/
 prom-data/
 grafana-data/
+uptime-kuma-data/
+*.pem
+*.key
+certs/
+alertmanager.yml
